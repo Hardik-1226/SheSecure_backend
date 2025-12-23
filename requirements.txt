@@ -1,0 +1,7 @@
+SpeechRecognition==3.10.0
+pyaudio>=0.2.11
+
+# Optional dependencies for alert notifications:
+# twilio>=8.0.0  # For SMS via Twilio
+# boto3>=1.26.0  # For SMS via AWS SNS
+
